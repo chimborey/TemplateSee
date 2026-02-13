@@ -9,10 +9,10 @@ const ContactComponents = () => {
                         </h2>
 
                         <div className="flex flex-wrap items-center mt-20 text-left">
-                              <div className="w-full md:w-3/5 lg:w-1/2 px-4">
+                              <div className="w-full md:w-3/5 lg:w-1/2 px-4" data-aos="fade-right" data-aos-delay="100">
                                     <img src="https://veirdo.in/cdn/shop/files/Artboard_7_31.jpg?v=1758348679" alt="gem" className="inline-block shadow-lg border border-merino-400 w-96 h-72 rounded-lg"/>
                               </div>
-                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 text-center md:text-left lg:pl-12">
+                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 text-center md:text-left lg:pl-12" data-aos="fade-left" data-aos-delay="100">
                                     <h3 className="font-bold mt-8 text-xl md:mt-0 sm:text-2xl">
                                           Simple integration
                                     </h3>
@@ -25,10 +25,10 @@ const ContactComponents = () => {
                         </div>
 
                         <div className="flex flex-wrap items-center mt-20 text-left">
-                              <div className="w-full md:w-3/5 lg:w-1/2 px-4">
+                              <div className="w-full md:w-3/5 lg:w-1/2 px-4" data-aos="fade-left" data-aos-delay="100">
                                     <img src="https://i.pinimg.com/236x/d4/73/34/d473343751e3afd2c9a62d4304e50e6c.jpg" alt="project members" className="inline-block rounded-lg w-96 h-72 shadow-lg border border-merino-400"/>
                               </div>
-                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 md:order-first text-center md:text-left lg:pr-12">
+                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 md:order-first text-center md:text-left lg:pr-12" data-aos="fade-right" data-aos-delay="100">
                                     <h3 className="font-bold mt-8 text-xl md:mt-0 sm:text-2xl">
                                           Easy collaboration
                                     </h3>
@@ -42,10 +42,10 @@ const ContactComponents = () => {
                         </div>
 
                         <div className="flex flex-wrap items-center mt-20 text-left">
-                              <div className="w-full md:w-3/5 lg:w-1/2 px-4">
+                              <div className="w-full md:w-3/5 lg:w-1/2 px-4" data-aos="fade-right" data-aos-delay="100">
                                     <img src="https://files.cdn.printful.com/o/upload/bfl-image/d3/23496_l_01-Art%20and%20text%20combos%20as%20t-shirt%20designs-min.jpg" alt="editor" className="inline-block rounded-lg w-96 h-72 shadow-lg border border-merino-400"/>
                               </div>
-                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 text-center md:text-left lg:pl-12">
+                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 text-center md:text-left lg:pl-12" data-aos="fade-left" data-aos-delay="100">
                                     <h3 className="font-bold mt-8 text-xl md:mt-0 sm:text-2xl">
                                           No more syntax errors
                                     </h3>
@@ -59,10 +59,10 @@ const ContactComponents = () => {
                         </div>
 
                         <div className="flex flex-wrap items-center mt-20 text-center">
-                              <div className="w-full md:w-3/5 lg:w-1/2 px-4">
+                              <div className="w-full md:w-3/5 lg:w-1/2 px-4" data-aos="fade-left" data-aos-delay="100">
                                     <img src="https://orangegiftsandprints.com/wp-content/uploads/2023/04/Follow-your-heart-tshirt.jpg" alt="bulk editing" className="inline-block rounded-lg w-96 h-72 shadow-lg border border-merino-400"/>
                               </div>
-                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 md:order-first text-center md:text-left lg:pr-12">
+                              <div className="w-full md:w-2/5 lg:w-1/2 px-4 md:order-first text-center md:text-left lg:pr-12" data-aos="fade-right" data-aos-delay="100">
                                     <h3 className="font-bold mt-8 text-xl md:mt-0 sm:text-2xl">
                                           Bulk editing
                                     </h3>

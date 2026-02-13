@@ -3,7 +3,7 @@ import React from 'react'
 const FooterComponets = () => {
       return (
             <section className='w-full'>
-                  <footer className="bg-gray-900 text-white py-14">
+                  <footer className="bg-gray-900 text-white py-14" data-aos="zoom-out" data-aos-delay="100">
                         <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
                               <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
                                     {/* <!-- Footer Left: Logo and Description --> */}

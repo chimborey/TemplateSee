@@ -3,7 +3,7 @@ import React from 'react'
 const LogoConponents = () => {
       return (
             <section className='w-full py-14 mt-14 h-full'>
-                  <section className=" container relative overflow-hidden bg-gray-50 sm:py-16">
+                  <section className=" container relative overflow-hidden bg-gray-50 sm:py-16" data-aos="zoom-in" data-aos-duration="1000">
                         <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
                               <div className="grid items-center grid-cols-1 xl:grid-cols-2">
                                     <div className="px-8 text-center xl:text-left xl:pr-16 md:max-w-2xl md:mx-auto xl:max-w-none">
